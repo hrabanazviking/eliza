@@ -771,3 +771,21 @@ packages/chip/mechanical/e1-phone/out/e1-phone-exploded-frames/
 # Zig build cache + compiled output.
 **/.zig-cache/
 **/zig-out/
+
+# --- user-data guard (Volmarr ecosystem law, 2026-11-26: user data is never committed) ---
+.env.*
+*.pfx
+credentials.json
+credentials.*
+*secret*
+*.token
+intake.token
+.vault_key
+vault.json.enc
+vault_meta.json
+.kista/
+chat-logs/
+chat_logs/
+transcripts/
+sessions/
+saves/
